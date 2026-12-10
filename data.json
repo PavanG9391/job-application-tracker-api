@@ -1,0 +1,29 @@
+{
+  "applications": [
+    {
+      "id": 1,
+      "company": "Infosys",
+      "role": "SWE",
+      "status": "applied"
+    },
+    {
+      "id": 2,
+      "company": "TCS",
+      "role": "SDE",
+      "status": "interview"
+    },
+    {
+      "id": 3,
+      "company": "Wipro",
+      "role": "Full Stack Developer",
+      "status": "applied"
+    },
+    {
+      "id": 4,
+      "company": "Nividia",
+      "role": "FrontEnd",
+      "status": "selected",
+      "appliedDate": "2026-12-10"
+    }
+  ]
+}
